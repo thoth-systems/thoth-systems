@@ -16,6 +16,8 @@ The objective is to move beyond isolated language-model interactions toward a co
 
 [THOTH Research & Development on Substack](https://thothresearchlab.substack.com)
 
+Introductory article: [Beyond Intelligence: Introducing THOTH Research](https://thothresearchlab.substack.com/p/beyond-intelligence-introducing-thoth)
+
 ## Research Notes
 
 - [001 — Intelligence is not the same as reliability](research-notes/001-intelligence-is-not-the-same-as-reliability.md) — 12 December 2026
