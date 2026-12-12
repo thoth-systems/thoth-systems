@@ -14,6 +14,8 @@ THOTH is a research and engineering initiative developing a model-independent co
 
 The objective is to move beyond isolated language-model interactions toward a coherent, long-term intellectual partnership without requiring the user to continuously manage the system's memory or behavioral consistency.
 
+[THOTH Research & Development on Substack](https://thothresearchlab.substack.com)
+
 ## Research Notes
 
 - [001 — Intelligence is not the same as reliability](research-notes/001-intelligence-is-not-the-same-as-reliability.md) — 12 December 2026
