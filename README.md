@@ -6,7 +6,7 @@ Proprietary AI Research & Development
 
 ![Development](https://img.shields.io/badge/Development-Active-238636)
 ![Phase](https://img.shields.io/badge/Phase-MVP--1-0969da)
-![Tests](https://img.shields.io/badge/Engineering%20tests-1406%2F1406%20passed-238636)
+![Tests](https://img.shields.io/badge/Engineering%20tests-1429%2F1429%20passed-238636)
 
 ## Research vision
 
@@ -36,10 +36,10 @@ Both approaches will be evaluated against shared engineering and behavioral crit
 | Indicator | Latest reported result |
 | --- | --- |
 | Development phase | MVP-1 — foundational implementation |
-| Engineering tests | 1406 / 1406 passed |
-| Last engineering update | 20 December 2026, 00:41 ICT |
-| Lines of code | 6,776 |
-| Source files | 51 |
+| Engineering tests | 1429 / 1429 passed |
+| Last engineering update | 20 December 2026, 01:26 ICT |
+| Lines of code | 6,959 |
+| Source files | 52 |
 | Architecture candidates | 2 planned |
 | First implementation publication | 25 November 2026, ICT |
 
@@ -66,6 +66,6 @@ THOTH Systems is in active research and prototype development. This public profi
 
 Source code, detailed architecture specifications, and internal engineering records remain private.
 
-*Status snapshot: 20 December 2026, 00:41 ICT. Metrics are automatically updated after successful engineering tests, not live runtime telemetry.*
+*Status snapshot: 20 December 2026, 01:26 ICT. Metrics are automatically updated after successful engineering tests, not live runtime telemetry.*
 
 © 2026 THOTH Systems. All rights reserved.
